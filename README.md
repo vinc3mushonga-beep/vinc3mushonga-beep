@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi there, I'm a Cybersecurity GRC & Cloud Architecture Specialist 👋
 
-<!--
-**vinc3mushonga-beep/vinc3mushonga-beep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A compliance-driven security professional with a specialized focus on mapping enterprise and hybrid-cloud architectures to global privacy, security, and risk frameworks. I bridge the gap between high-level executive risk strategy and technical infrastructure configuration.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎖️ Core Professional Stack & Credentials
+* **Cloud Security Security:** Certificate of Cloud Security Knowledge (**CCSK** | Cloud Security Alliance)
+* **Data Privacy Management:** **ISO/IEC 27701** Alignment & South African **POPIA** Framework Specialist
+* **Risk Architecture:** **Harvard VPAL** (Managing Risk in the Information Age) & UCT Cybersecurity Fundamentals
+* **Vulnerability Infrastructure:** **Qualys VMDR** Continuous Telemetry & TruRisk SLA Enforcement
+* **Cloud Environments:** **AWS** Certified Cloud Architecture Tracks
+
+---
+
+## 🛠️ Featured Portfolio Project
+### [🛡️ Project BorderShield GRC](https://github.com)
+A comprehensive **Secure Hybrid-Cloud Reference Architecture & Compliance Blueprint** designed for sovereign data boundaries. 
+* **The Architecture:** Deploys a zero-trust perimeter utilizing AWS Shield and Route 53, feeding into an on-premises Sovereign Data Centre.
+* **The GRC Focus:** Implements an edge-node biometric data-minimisation strategy that maps directly to **ISO/IEC 27701** clauses and South African **POPIA** statutory conditions.
+* **The Engineering:** Establishes rigorous local kiosk OS hardening policies and automated patching remediation SLAs governed by **Qualys TruRisk metrics**.
+
+---
+
+## 📈 Let's Connect!
+I am passionate about securing critical cloud infrastructure and ensuring enterprise compliance. 
+* 💼 **LinkedIn:** [Connect with me on LinkedIn](www.linkedin.com/in/vince-mushongaccsk)
+* 💬 Ask me about: **Cloud Shared Responsibility, Privacy Impact Assessments, and Enterprise Risk Registers**
