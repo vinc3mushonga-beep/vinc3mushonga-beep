@@ -24,5 +24,5 @@ A comprehensive **Secure Hybrid-Cloud Reference Architecture & Compliance Bluepr
 
 ## 📈 Let's Connect!
 I am passionate about securing critical cloud infrastructure and ensuring enterprise compliance. 
-* 💼 **LinkedIn:** [Connect with me on LinkedIn](www.linkedin.com/in/vince-mushongaccsk)
+* 💼 **LinkedIn:** [Connect with me on LinkedIn](linkedin.com/in/vince-mushongaccsk)
 * 💬 Ask me about: **Cloud Shared Responsibility, Privacy Impact Assessments, and Enterprise Risk Registers**
